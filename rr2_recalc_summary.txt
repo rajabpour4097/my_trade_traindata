@@ -1,0 +1,5 @@
+wins=22
+losses=51
+unknown=0
+decisive=73
+win_rate_pct=30.14

@@ -1,0 +1,5 @@
+wins=57
+losses=64
+break_even=0
+decisive=121
+win_rate_pct=47.11

@@ -1,0 +1,2 @@
+ALL: wins=52, losses=59, decisive=111, win_rate_pct=46.85
+DIST>2: wins=41, losses=52, decisive=93, win_rate_pct=44.09

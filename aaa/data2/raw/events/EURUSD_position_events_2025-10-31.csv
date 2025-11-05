@@ -1,0 +1,3 @@
+dt_utc,dt_iran,symbol,ticket,event,direction,stage,entry,current_price,sl,tp,risk_abs,profit_R,locked_R,volume,note
+2025-10-31 10:22:01,2025-10-31 13:52:01,EURUSD,102887448,open_order,buy,0,1.1569099999999999,1.1569099999999999,1.15655,1.15763,0.00035999999999991594,0.0,,0.29,initial order
+2025-10-31 10:22:01,2025-10-31 13:52:01,EURUSD,102887448,open,buy,0,1.15691,1.15691,1.15655,1.15763,0.000360000000000138,0.0,,0.29,position registered

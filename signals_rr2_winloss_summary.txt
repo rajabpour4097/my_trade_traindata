@@ -1,0 +1,6 @@
+rows_rr2=38
+wins=14
+losses=24
+unknown=0
+decisive=38
+win_rate_pct=36.84

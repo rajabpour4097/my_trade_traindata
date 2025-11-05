@@ -1,0 +1,2 @@
+dt_utc,dt_iran,symbol,strategy,direction,rr,entry,sl,tp,fib_0,fib_0705,fib_09,fib_1,confidence,features_json,note
+2025-10-13 13:02:01,2025-10-13 16:32:01,EURUSD,swing_fib_v1,sell,1.2,1.1568100000000001,1.1570170000000002,,1.15618,1.15683565,1.1570170000000002,1.15711,,,triggered_by_pullback

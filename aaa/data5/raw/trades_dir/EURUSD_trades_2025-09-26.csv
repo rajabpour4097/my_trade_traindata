@@ -1,0 +1,2 @@
+dt_utc,dt_iran,symbol,side,req_price,req_vol,req_deviation,req_filling,retcode,order,deal,result_price,result_comment,sl,tp,magic,reason,risk_abs
+2025-09-26 08:08:01,2025-09-26 11:38:01,EURUSD,SELL,1.16788,0.04,20,,10009,92779447,0,0.0,Request executed,1.16814,1.16757,234000,strategy_signal,0.00025999999999992696

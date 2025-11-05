@@ -1,0 +1,5 @@
+dt_utc,dt_iran,symbol,strategy,direction,rr,entry,sl,tp,fib_0,fib_0705,fib_09,fib_1,confidence,features_json,note
+2025-08-28 06:49:03,2025-08-28 10:19:03,EURUSD,swing_fib_v1,sell,1.2,1.16401,1.163411,,1.16369,1.16347145,1.163411,1.16338,,,triggered_by_pullback
+2025-08-28 08:24:00,2025-08-28 11:54:00,EURUSD,swing_fib_v1,sell,1.2,1.1636199999999999,1.163084,,1.16339,1.1631502999999999,1.163084,1.16305,,,triggered_by_pullback
+2025-08-28 12:07:02,2025-08-28 15:37:02,EURUSD,swing_fib_v1,sell,1.2,1.16716,1.16705,,1.16656,1.16690545,1.167001,1.16705,,,triggered_by_pullback
+2025-08-28 13:03:00,2025-08-28 16:33:00,EURUSD,swing_fib_v1,buy,1.2,1.16647,1.16649,,1.16779,1.1668735000000001,1.16662,1.16649,,,triggered_by_pullback

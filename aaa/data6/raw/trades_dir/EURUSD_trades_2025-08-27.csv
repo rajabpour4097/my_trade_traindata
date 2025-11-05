@@ -1,0 +1,4 @@
+dt_utc,dt_iran,symbol,side,req_price,req_vol,req_deviation,req_filling,retcode,order,deal,result_price,result_comment,sl,tp,magic,reason
+2025-08-27 08:43:01,2025-08-27 12:13:01,EURUSD,SELL,1.15839,44.07,20,,10009,169020609,137854998,1.15839,Request executed,1.15859,1.15815,234000,strategy_signal
+2025-08-27 13:44:02,2025-08-27 17:14:02,EURUSD,BUY,1.15867,37.85,20,,10009,169103265,137931216,1.15867,Request executed,1.15844,1.15895,234000,strategy_signal
+2025-08-27 14:29:01,2025-08-27 17:59:01,EURUSD,BUY,1.15886,25.69,20,,10009,169118504,137945051,1.15886,Request executed,1.15852,1.15927,234000,strategy_signal

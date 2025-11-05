@@ -1,0 +1,4 @@
+DIST>1: total=105, wins=49, losses=56
+rr_avg=1.4739
+total_r=16.22
+profit_pct=16.22

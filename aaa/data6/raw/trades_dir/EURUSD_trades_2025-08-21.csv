@@ -1,0 +1,2 @@
+dt_utc,dt_iran,symbol,side,req_price,req_vol,req_deviation,req_filling,retcode,order,deal,result_price,result_comment,sl,tp,magic,reason
+2025-08-21 22:46:05,2025-08-22 02:16:05,EURUSD,SELL,1.16123,28.45,20,,10009,168046413,136980948,1.16123,Request executed,1.16155,1.16084,234000,strategy_signal

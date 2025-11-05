@@ -1,0 +1,5 @@
+from=2025-10-15
+wins=15
+losses=25
+decisive=40
+win_rate_pct=37.50
